@@ -1,0 +1,2 @@
+# mymines.github.io-
+mymines
